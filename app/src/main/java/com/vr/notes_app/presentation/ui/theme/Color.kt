@@ -1,4 +1,4 @@
-package com.vr.notes_app.ui.theme
+package com.vr.notes_app.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

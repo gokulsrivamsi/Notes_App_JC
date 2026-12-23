@@ -1,4 +1,4 @@
-package com.vr.notes_app
+package com.vr.notes_app.presentation
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,7 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.vr.notes_app.ui.theme.Notes_app_JCTheme
+import com.vr.notes_app.presentation.ui.theme.Notes_app_JCTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
